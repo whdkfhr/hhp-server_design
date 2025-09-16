@@ -53,7 +53,7 @@
 - **Description**: 예약 가능한 날짜 및 좌석 정보를 조회합니다.
 - **Request**
 ```
-Path Parameter: concertId (Long)
+Path Parameter: concertId (int)
 Header: Authorization: Bearer {token}
 ```
 - **Response**
